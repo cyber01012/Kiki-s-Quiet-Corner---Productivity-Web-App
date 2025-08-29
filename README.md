@@ -27,7 +27,7 @@ And that's it! You're ready to start writing notes. ૮ ˶´ ꒳ `˶ ა
 
 *   **A cozy home page:** A warm welcome to your quiet corner.
 *   **A place for your notes:** The `/notes` page is where you can see all your notes and add new ones.
-*   **A little about me:** The `/about` page has a little info about the creator of this corner.
+*   **A little about me:** The `/about` page has a little info about the creators of this corner.
 *   **A simple API:** You can also interact with your notes through a simple API.
 
 I hope you enjoy your time in my quiet corner! ૮ ´ ˘ ` ა
