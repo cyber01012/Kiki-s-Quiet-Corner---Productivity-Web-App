@@ -1,4 +1,5 @@
 # ૮ ˶´ ᵕˋ ˶ა Kiki's Quiet Corner ૮ • ﻌ - ა
+<img width="940" height="471" alt="kiki1" src="https://github.com/user-attachments/assets/4218ab9d-7155-481a-b919-b1b5ba5c831a" />
 
 Welcome to my quiet corner on the web! This is a smol and cute place to write down your thoughts and notes. 
 
@@ -31,3 +32,13 @@ And that's it! You're ready to start writing notes. ૮ ˶´ ꒳ `˶ ა
 *   **A simple API:** You can also interact with your notes through a simple API.
 
 I hope you enjoy your time in my quiet corner! ૮ ´ ˘ ` ა
+
+PICTURES
+
+<img width="940" height="471" alt="kiki1" src="https://github.com/user-attachments/assets/428294b6-a488-4bb5-9ddb-1d73d6118e89" />
+
+<img width="941" height="449" alt="kiki2" src="https://github.com/user-attachments/assets/930a0f37-29a5-4c62-88f8-610dcb214498" />
+<img width="940" height="473" alt="kiki3" src="https://github.com/user-attachments/assets/4571886d-b446-4bef-93d1-41291da680dd" />
+
+<img width="954" height="452" alt="kiki4" src="https://github.com/user-attachments/assets/4e7a0d1d-54ff-4fa9-9822-2a1b2ba1e39a" />
+
